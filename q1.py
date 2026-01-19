@@ -52,6 +52,10 @@ def first_stable_character(s):
         None
     """
     # TODO: Implement your solution here
+    hash_map={'a':0,'b':0,'c':0,'d':0,'e':0}
+    for i in s:
+        hash_map[i]++
+    for()
     pass
 
 
